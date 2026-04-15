@@ -430,13 +430,4 @@ if run:
     else:
         st.error("The selected algorithm did not produce a valid route to display on the map.")
 
-    st.header("Project Notes")
-    st.markdown(
-        """
-        - The airline network is modeled as a **weighted directed graph**.
-        - **Dijkstra's Algorithm** finds the minimum-distance route.
-        - **BFS** finds the route with the minimum number of flight connections.
-        - The delay-aware route uses a **heuristic penalty model**, not trained machine learning.
-        """
-    )
 
