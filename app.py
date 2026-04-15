@@ -1,6 +1,4 @@
 
-- airports.dat
-- routes.dat
 - final.ipynb
 - main.ipynb
 - project.ipynb
